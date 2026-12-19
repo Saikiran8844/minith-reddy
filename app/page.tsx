@@ -1,44 +1,41 @@
+import fs from "node:fs";
+import path from "node:path";
 import dynamic from "next/dynamic";
-import Loader from "@/components/Loader";
 import SmoothScroll from "@/components/SmoothScroll";
 import Cursor from "@/components/Cursor";
 import Nav from "@/components/Nav";
 import RevealEngine from "@/components/RevealEngine";
 import ResumeButton from "@/components/ResumeButton";
 import Hero from "@/components/sections/Hero";
-import Intro from "@/components/sections/Intro";
+import { resources } from "@/lib/content";
 
-// Below-the-fold sections are split into their own chunks.
-const Reach = dynamic(() => import("@/components/sections/Reach"));
+// Below-the-fold sections are split into their own chunks for fast initial load.
+const Work = dynamic(() => import("@/components/sections/Work"));
 const Experience = dynamic(() => import("@/components/sections/Experience"));
 const Workflow = dynamic(() => import("@/components/sections/Workflow"));
-const Capabilities = dynamic(() => import("@/components/sections/Capabilities"));
-const Commerce = dynamic(() => import("@/components/sections/Commerce"));
-const Social = dynamic(() => import("@/components/sections/Social"));
 const About = dynamic(() => import("@/components/sections/About"));
-const Story = dynamic(() => import("@/components/sections/Story"));
 const Contact = dynamic(() => import("@/components/sections/Contact"));
 
 export default function Home() {
+  // Only expose downloadable resource files that actually exist in /public/resources/
+  const availableResources = resources.filter((item) => {
+    const filePath = path.join(process.cwd(), "public", item.href.replace(/^\/+/, ""));
+    return fs.existsSync(filePath);
+  });
+
   return (
     <>
-      <Loader />
       <SmoothScroll />
       <Cursor />
       <Nav />
       <ResumeButton />
-      <main>
+      <main id="main-content">
         <Hero />
-        <Intro />
-        <Reach />
+        <Work />
         <Experience />
         <Workflow />
-        <Capabilities />
-        <Commerce />
-        <Social />
         <About />
-        <Story />
-        <Contact />
+        <Contact availableResources={availableResources} />
       </main>
       <RevealEngine />
     </>

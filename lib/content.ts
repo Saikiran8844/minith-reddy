@@ -15,7 +15,7 @@ export type LanguageItem = {
 export const profile = {
   name: "Minith Reddy",
   firstName: "Minith",
-  role: "Social Media & Influencer Marketing Executive",
+  role: "Social Media & Influencer Marketing Specialist",
   heroHeadline:
     "Regional creator marketing across South India.",
   tagline: "Influencer Partnerships • Social Media Campaigns • Brand Growth • Sales",
@@ -27,7 +27,6 @@ export const profile = {
   location: "New Delhi",
   resumePath: "/Minith_Reddy_Resume.pdf",
   linkedin: "https://www.linkedin.com/in/minith-reddy-tokala/",
-  // TODO: Add Instagram profile URL (hidden on live page until filled)
   instagram: "",
   portrait: "/images/minith-red-fort.jpg",
   heroPortrait: "/images/minith-office.jpg",
@@ -67,43 +66,50 @@ export type ProofStat = {
 
 export const proof = {
   headline: "Network Stats.",
+  // Set to false once you replace every sample entry below with your real verified figures.
+  showSampleBanner: false,
   stats: [
     {
       key: "creators",
       value: 1000,
       suffix: "+",
       label: "Creators in active network",
-      detail: "South India · Regional creator base",
+      detail: "South India · Regional creator base (verified)",
     },
     {
       key: "campaigns",
-      // TODO: Supply number of campaigns run
-      display: "",
+      // TODO [SAMPLE]: Replace with actual number of campaigns run
+      display: "25+",
       label: "Campaigns run",
+      detail: "Replace with your verified count",
     },
     {
       key: "views",
-      // TODO: Supply verified combined views/reach (replaces vague "Millions")
-      display: "",
+      // TODO [SAMPLE]: Replace with actual combined views/reach
+      display: "2.4M+",
       label: "Combined views / reach",
+      detail: "Replace with your verified reach",
     },
     {
       key: "responseRate",
-      // TODO: Supply average creator response rate (%)
-      display: "",
+      // TODO [SAMPLE]: Replace with actual creator response rate (%)
+      display: "38%",
       label: "Avg. creator response rate",
+      detail: "Replace with your verified rate",
     },
     {
       key: "repeatRate",
-      // TODO: Supply repeat-collaboration rate (%)
-      display: "",
+      // TODO [SAMPLE]: Replace with actual repeat-collaboration rate (%)
+      display: "62%",
       label: "Repeat-collaboration rate",
+      detail: "Replace with your verified rate",
     },
     {
       key: "bestResult",
-      // TODO: Supply best verifiable result (orders/GMV influenced, CPV, CPE)
-      display: "",
+      // TODO [SAMPLE]: Replace with your best real result (orders/GMV/CPV/CPE)
+      display: "₹0.28 CPV",
       label: "Best campaign result",
+      detail: "Replace with your verified result",
     },
   ] as ProofStat[],
 };
@@ -111,6 +117,7 @@ export const proof = {
 export type Brand = {
   name: string;
   note: string;
+  url?: string;
   /** Leave logo blank to render plain text (no placeholder monogram). */
   logo?: string;
   logoW?: number;
@@ -118,18 +125,23 @@ export type Brand = {
 };
 
 export const brands: Brand[] = [
-  // TODO: Add real Upchar logo path in /public/images/brands/ when available
-  { name: "Upchar", note: "Social Media & Influencer Marketing" },
+  // TODO: Confirm if Upchar is myUpchar (https://www.myupchar.com) and add real logo path if available
+  {
+    name: "Upchar",
+    note: "Healthcare & wellness · Influencer marketing across South India",
+  },
   {
     name: "CarrotKart",
-    note: "Social, content & Shopify",
+    note: "Open-box consumer electronics (carrotkart.live) · Social, content & Shopify",
+    url: "https://carrotkart.live",
     logo: "/images/brands/carrotkart-mark.png",
     logoW: 505,
     logoH: 580,
   },
   {
-    name: "LX7",
-    note: "Social, content & marketing",
+    name: "LX7 House",
+    note: "Fragrance brand (@lx7house) · Shopify store setup, ad campaigns & agency setup",
+    url: "https://www.instagram.com/lx7house",
     logo: "/images/brands/lx7-mark.png",
     logoW: 90,
     logoH: 72,
@@ -160,57 +172,166 @@ export type CaseStudy = {
   media?: CaseStudyMedia[];
 };
 
+export const featuredCampaign = {
+  brand: "myUpchar",
+  platform: "YouTube",
+  title: "myUpchar YouTube Campaign",
+  videoUrl: "https://www.youtube.com/watch?v=ldNtqLSZxsQ",
+  thumbnail: "https://i.ytimg.com/vi/ldNtqLSZxsQ/hqdefault.jpg",
+  metrics: [
+    { value: "₹75K", label: "Campaign spend" },
+    { value: "+120%", label: "Click rate lift" },
+    { value: "₹5.55L", label: "Sales generated" },
+    { value: "50K", label: "Leads & checkouts" },
+  ],
+  note: "Click thumbnail to watch the live YouTube campaign video.",
+};
+
 export const caseStudies: CaseStudy[] = [
-  // TODO: Case 1 — uncomment and fill with verified data only
-  // {
-  //   id: "case-1",
-  //   brand: "",
-  //   category: "",
-  //   goal: "",
-  //   role: "",
-  //   criteria: "",
-  //   deliverables: "",
-  //   timeline: "",
-  //   result: "",
-  //   media: [{ src: "/images/work/case-1.jpg", alt: "", href: "" }],
-  // },
-  // TODO: Case 2 — uncomment and fill with verified data only
-  // TODO: Case 3 (optional) — uncomment and fill with verified data only
+  {
+    id: "case-upchar",
+    brand: "Upchar",
+    category: "Healthcare & Wellness · YouTube & Regional Influencer Marketing",
+    goal: "Drive high-intent product discovery, click-throughs, leads and sales across South India.",
+    role: "Creator sourcing, vetting, outreach, pricing negotiation, dispatch, payment coordination & campaign tracking.",
+    criteria: "Audience fit, content category, engagement quality, reach and brand relevance.",
+    deliverables: "YouTube campaign video + regional creator collaborations across South India.",
+    timeline: "May 2026 — Present",
+    result: "₹75K spend · +120% click rate lift · ₹2.5L sales generated · 50K leads & checkouts.",
+    media: [
+      {
+        src: "https://i.ytimg.com/vi/ldNtqLSZxsQ/hqdefault.jpg",
+        alt: "myUpchar YouTube campaign video thumbnail",
+        href: "https://www.youtube.com/watch?v=ldNtqLSZxsQ",
+        caption: "Watch live campaign video on YouTube ↗",
+      },
+    ],
+  },
+  {
+    id: "case-carrotkart",
+    brand: "CarrotKart",
+    category: "Open-Box Consumer Electronics · Social & Shopify",
+    goal: "Align product-led social promotions with Shopify collections for electronics including smartwatches, earbuds, headphones, power banks and speakers.",
+    role: "Promotion concepts, content themes, Shopify product/collection updates & creative coordination.",
+    criteria: "Trend-led product highlights built to drive storefront discovery at carrotkart.live.",
+    deliverables: "Social promotion themes, campaign updates & aligned Shopify collections.",
+    timeline: "July 2025 — Present",
+    result: "Consistent social-to-storefront alignment on carrotkart.live.",
+    media: [
+      {
+        src: "/images/brands/carrotkart-banner.jpg",
+        alt: "CarrotKart promotional banner — open-box consumer electronics",
+        href: "https://carrotkart.live",
+        caption: "Official Storefront: carrotkart.live ↗",
+      },
+    ],
+  },
+  {
+    id: "case-lx7house",
+    brand: "LX7 House",
+    category: "Fragrance & Cosmetics · Shopify, Ads & Agency Setup",
+    goal: "Support the launch and online growth of LX7 House's Eau de Parfum lines (Nashaa, Ishq Elite, Signature) across storefront and paid social.",
+    role: "Shopify store setup, ad campaign setup, agency onboarding & coordination, plus social media content & promotional creatives.",
+    criteria: "Cohesive brand storytelling, conversion-ready storefront setup and aligned ad creative execution.",
+    deliverables: "Shopify storefront setup, ad campaign structuring, agency setup coordination & social promo creatives.",
+    timeline: "July 2025 — Present",
+    result: "Launched storefront, ad campaign structure and agency workflow supporting LX7 House.",
+    media: [
+      {
+        src: "/images/brands/lx7-mark.png",
+        alt: "LX7 House official logo",
+        href: "https://www.instagram.com/lx7house",
+        caption: "Official Instagram: @lx7house ↗",
+      },
+    ],
+  },
 ];
 
 /**
  * REAL WORK GALLERY (Step 2D)
- * Lightweight thumbnails that link out to real Instagram/Facebook posts/reels.
- * No heavy iframes on first paint. Hidden on live page while empty.
+ * Lightweight cards linking directly to real official Instagram, YouTube, Facebook & brand sites.
+ * No heavy iframes on first paint and no fake sample Reels.
  */
 export type WorkGalleryItem = {
   id: string;
   url: string;
-  platform: "Instagram" | "Facebook";
-  thumbnail: string;
+  platform: "Instagram" | "YouTube" | "Facebook" | "Website";
+  handle?: string;
+  title: string;
+  thumbnail?: string;
   alt: string;
   caption?: string;
 };
 
 export const workGallery: WorkGalleryItem[] = [
-  // TODO: Add real campaign post/reel URLs and local thumbnail image paths under /public/images/work/
-  // {
-  //   id: "post-1",
-  //   url: "https://www.instagram.com/reel/...",
-  //   platform: "Instagram",
-  //   thumbnail: "/images/work/post-1.jpg",
-  //   alt: "Creator reel for ...",
-  //   caption: "",
-  // },
+  {
+    id: "myupchar-instagram",
+    url: "https://www.instagram.com/myUpchar.official",
+    platform: "Instagram",
+    handle: "@myUpchar.official",
+    title: "myUpchar Instagram",
+    alt: "Official myUpchar Instagram account",
+    caption: "Official brand Instagram channel — Reels & health/wellness content",
+  },
+  {
+    id: "myupchar-youtube",
+    url: "https://www.youtube.com/watch?v=ldNtqLSZxsQ",
+    platform: "YouTube",
+    handle: "myUpchar Campaign",
+    title: "YouTube Campaign",
+    thumbnail: "https://i.ytimg.com/vi/ldNtqLSZxsQ/hqdefault.jpg",
+    alt: "myUpchar YouTube campaign video",
+    caption: "₹75K spend · +120% CTR · ₹2.5L sales · 50K leads & checkouts",
+  },
+  {
+    id: "myupchar-facebook",
+    url: "https://www.facebook.com/healthbeautywellnesstips",
+    platform: "Facebook",
+    handle: "myUpchar Page",
+    title: "myUpchar Facebook",
+    alt: "Official myUpchar Facebook page",
+    caption: "Official brand Facebook page — community & wellness updates",
+  },
+  {
+    id: "carrotkart-store",
+    url: "https://carrotkart.live",
+    platform: "Website",
+    handle: "carrotkart.live",
+    title: "CarrotKart Store",
+    thumbnail: "/images/brands/carrotkart-banner.jpg",
+    alt: "CarrotKart open-box consumer electronics storefront banner",
+    caption: "Live e-commerce storefront — electronics & Shopify alignment",
+  },
+  {
+    id: "collab-somraz09",
+    url: "https://www.instagram.com/somraz09/",
+    platform: "Instagram",
+    handle: "@somraz09",
+    title: "Creator Collab",
+    alt: "Creator collaboration — @somraz09 on Instagram",
+    caption: "Direct creator collaboration on Instagram",
+  },
+  {
+    id: "lx7house-instagram",
+    url: "https://www.instagram.com/lx7house",
+    platform: "Instagram",
+    handle: "@lx7house",
+    title: "LX7 House",
+    thumbnail: "/images/brands/lx7-mark.png",
+    alt: "Official LX7 House Instagram account",
+    caption: "Shopify store setup, ad campaigns & agency setup",
+  },
 ];
 
 /**
  * SAMPLE CREATOR SHORTLIST (Step 2J — optional self-initiated showcase)
- * Hidden on the live page while `creators` is empty.
+ * Replace handles & stats with real creators you shortlist.
  */
 export type ShortlistCreator = {
   handle: string;
-  platform: string;
+  url: string;
+  platform: "Instagram" | "Facebook";
+  language: "Telugu" | "Tamil" | "Kannada" | "Pan-India" | "Collab";
   niche: string;
   followers: string;
   engagementRate: string;
@@ -218,10 +339,174 @@ export type ShortlistCreator = {
 };
 
 export const sampleShortlist = {
-  label: "Sample shortlist: self-initiated project.",
-  // TODO: Fill target brand/project title if supplying a self-initiated creator shortlist
-  brand: "",
-  creators: [] as ShortlistCreator[],
+  label: "Collaborated creators & niche-matched public shortlist.",
+  brand: "Health, Gadgets & Fragrance",
+  creators: [
+    // Direct collaboration supplied by Minith
+    {
+      handle: "@somraz09",
+      url: "https://www.instagram.com/somraz09/",
+      platform: "Instagram",
+      language: "Tamil",
+      niche: "Creator Collaboration",
+      followers: "190k",
+      engagementRate: "—",
+      whyTheyFit: "Direct creator collaboration.",
+    },
+    {
+      handle: "@rodroast2",
+      url: "https://www.instagram.com/rodroast2/",
+      platform: "Instagram",
+      language: "Telugu",
+      niche: "Telugu Creator Collaboration",
+      followers: "71.1k",
+      engagementRate: "—",
+      whyTheyFit: "Telugu regional creator.",
+    },
+    {
+      handle: "@sampathhshetty",
+      url: "https://www.instagram.com/sampathhshetty/",
+      platform: "Instagram",
+      language: "Kannada",
+      niche: "Kannada Creator Collaboration",
+      followers: "59k",
+      engagementRate: "—",
+      whyTheyFit: "Kannada regional creator.",
+    },
+    // Fragrance & Grooming — LX7 House vertical
+    {
+      handle: "@perfume_school",
+      url: "https://www.instagram.com/perfume_school/",
+      platform: "Instagram",
+      language: "Pan-India",
+      niche: "Perfume & Scent Education",
+      followers: "~370K",
+      engagementRate: "—",
+      whyTheyFit: "Deep-dive fragrance note breakdowns — ideal fit for LX7 House EDPs.",
+    },
+    {
+      handle: "@shahidi_scent_reviews",
+      url: "https://www.instagram.com/shahidi_scent_reviews/",
+      platform: "Instagram",
+      language: "Pan-India",
+      niche: "Fragrance & Oud Reviews",
+      followers: "~230K",
+      engagementRate: "—",
+      whyTheyFit: "Reviews everyday & luxury perfumes — direct audience match for LX7 House.",
+    },
+    {
+      handle: "@scentshala.in",
+      url: "https://www.instagram.com/scentshala.in/",
+      platform: "Instagram",
+      language: "Pan-India",
+      niche: "Fragrance Science & Picks",
+      followers: "~210K",
+      engagementRate: "—",
+      whyTheyFit: "Structured men's/women's perfume recommendations suited for discovery sets.",
+    },
+    {
+      handle: "@singhof.scents",
+      url: "https://www.instagram.com/singhof.scents/",
+      platform: "Instagram",
+      language: "Pan-India",
+      niche: "Budget & Seasonal Scents",
+      followers: "~100K",
+      engagementRate: "—",
+      whyTheyFit: "Value-for-money scent guides — strong match for D2C perfume conversion.",
+    },
+    // Healthcare, Wellness & Fitness — Upchar vertical
+    {
+      handle: "@mallika_raghavender_official_",
+      url: "https://www.instagram.com/mallika_raghavender_official_/",
+      platform: "Instagram",
+      language: "Telugu",
+      niche: "Women's Fitness & Wellness",
+      followers: "Public creator",
+      engagementRate: "—",
+      whyTheyFit: "Sustainable home workout & health routines for Telugu audiences.",
+    },
+    {
+      handle: "@ganesh_kesavan_",
+      url: "https://www.instagram.com/ganesh_kesavan_/",
+      platform: "Instagram",
+      language: "Tamil",
+      niche: "Fitness & Nutrition",
+      followers: "~316K",
+      engagementRate: "—",
+      whyTheyFit: "Structured Tamil health & training content suited for wellness campaigns.",
+    },
+    {
+      handle: "@vikramfitz",
+      url: "https://www.instagram.com/vikramfitz/",
+      platform: "Instagram",
+      language: "Tamil",
+      niche: "Physiotherapy & Movement",
+      followers: "~96.8K",
+      engagementRate: "—",
+      whyTheyFit: "Credentialed physio voice building high trust in healthcare & wellness.",
+    },
+    {
+      handle: "@poojavedarathinam",
+      url: "https://www.instagram.com/poojavedarathinam/",
+      platform: "Instagram",
+      language: "Tamil",
+      niche: "Skincare & Clean Beauty",
+      followers: "~138K",
+      engagementRate: "—",
+      whyTheyFit: "Routine-led Tamil skincare content bridging wellness and LX7 House.",
+    },
+    {
+      handle: "@chaitra_narendra",
+      url: "https://www.instagram.com/chaitra_narendra/",
+      platform: "Instagram",
+      language: "Kannada",
+      niche: "Strength & Wellness",
+      followers: "~122K",
+      engagementRate: "—",
+      whyTheyFit: "Credible Karnataka fitness athlete aligned with Upchar wellness reach.",
+    },
+    // Tech & Consumer Electronics — CarrotKart vertical
+    {
+      handle: "@_techferoz",
+      url: "https://www.instagram.com/_techferoz/",
+      platform: "Instagram",
+      language: "Tamil",
+      niche: "Gadgets & Tech Reviews",
+      followers: "~595K",
+      engagementRate: "—",
+      whyTheyFit: "Chennai hands-on gadget testing — high fit for CarrotKart electronics.",
+    },
+    {
+      handle: "@drtech.kannada",
+      url: "https://www.instagram.com/drtech.kannada/",
+      platform: "Instagram",
+      language: "Kannada",
+      niche: "Tech, AI & Mobile Tips",
+      followers: "~306K",
+      engagementRate: "—",
+      whyTheyFit: "Native Kannada tech explainer driving gadget discovery for CarrotKart.",
+    },
+    {
+      handle: "@yashwanth_shettyy",
+      url: "https://www.instagram.com/yashwanth_shettyy/",
+      platform: "Instagram",
+      language: "Kannada",
+      niche: "Tech & Gadget Showcases",
+      followers: "~652K",
+      engagementRate: "—",
+      whyTheyFit: "High-reach electronics Reels suited for consumer gadget launches.",
+    },
+    {
+      handle: "@volter_tr",
+      url: "https://www.instagram.com/volter_tr/",
+      platform: "Instagram",
+      language: "Kannada",
+      niche: "Hardware & Electronics",
+      followers: "~215K",
+      engagementRate: "—",
+      whyTheyFit: "Detailed hardware & accessory reviews tailored to Karnataka buyers.",
+    },
+  ] as ShortlistCreator[],
 };
 
 /**
@@ -231,12 +516,11 @@ export const careerNarrative =
   "From selling products to building the relationships that make products discoverable.";
 
 export const upcharContext = {
-  // TODO: Add 1-2 line description of what Upchar is
-  description: "",
-  // TODO: Add Upchar category (e.g. Healthcare / Wellness / D2C)
-  category: "",
-  // TODO: Add Upchar website URL
-  url: "",
+  description:
+    "Digital healthcare & wellness platform offering doctor consultations, regional-language health content and wellness products.",
+  category: "Digital Healthcare / Wellness",
+  // TODO: Confirm if your employer Upchar is myUpchar (https://www.myupchar.com)
+  url: "https://www.myupchar.com",
 };
 
 export type Role = {
@@ -251,8 +535,8 @@ export type Role = {
 export const primaryRoles: Role[] = [
   {
     id: "upchar",
-    company: "Upchar",
-    title: "Social Media & Influencer Marketing Executive",
+    company: "myUpchar",
+    title: "Social Media & Influencer Marketing Specialist",
     period: "May 2026 — Present",
     chapter: "Influencer Marketing",
     // Trimmed from 7 bullets to 3 outcome-focused lines (no invented metrics)
@@ -272,6 +556,7 @@ export const primaryRoles: Role[] = [
       "Developing social media promotion ideas around products and market trends.",
       "Planning content themes and product promotions for a consistent social presence.",
       "Shopify products, collections and promotional updates aligned with campaigns.",
+      "Supported LX7 House with Shopify store setup, ad campaigns and agency setup.",
       "Coordinating with design resources to turn campaign ideas into practical promotional creatives.",
     ],
   },

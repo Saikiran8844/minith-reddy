@@ -118,9 +118,8 @@ export default function Experience() {
           {progression.map((p, i) => (
             <li key={p} className="flex items-center gap-3">
               <span
-                className={`transition-colors duration-700 ${
-                  step.includes(i) ? "text-flare" : "text-bone/55"
-                }`}
+                className={`transition-colors duration-700 ${step.includes(i) ? "text-flare" : "text-bone/55"
+                  }`}
               >
                 {p}
               </span>
@@ -177,10 +176,10 @@ export default function Experience() {
           </div>
         </div>
 
-        {/* 2 — CarrotKart / LX7 (with E-commerce / Shopify folded in) */}
+        {/* 2 — CarrotKart / LX7 House */}
         <FeatureRole role={carrot} index="B" visual="commerce" />
 
-        {/* 3 — Upchar (trimmed to 3 outcome-focused lines + optional context) */}
+        {/* 3 — Upchar */}
         <FeatureRole role={upchar} index="A" visual="creators" />
       </div>
     </section>
@@ -250,7 +249,7 @@ function FeatureRole({
             {role.period}
           </p>
 
-          {/* Optional Upchar context block — hidden until Minith supplies details */}
+          {/* Upchar context block */}
           {hasUpcharContext && (
             <div data-h-item className="mt-8 rounded-xl border border-bone/15 bg-ink-2 p-5">
               {upcharContext.category && (
@@ -268,13 +267,13 @@ function FeatureRole({
                   rel="noopener noreferrer"
                   className="mt-3 inline-block text-sm font-medium text-bone underline decoration-flare underline-offset-4 hover:text-flare"
                 >
-                  Visit Upchar ↗
+                  Visit myUpchar ↗
                 </a>
               )}
             </div>
           )}
 
-          {/* CarrotKart / LX7 real brand asset */}
+          {/* CarrotKart / LX7 House real brand asset */}
           {visual === "commerce" && (
             <div className="relative mt-10 hidden h-[30vh] overflow-hidden rounded-xl border border-bone/15 lg:block">
               <Image
@@ -288,13 +287,13 @@ function FeatureRole({
               <div className="absolute bottom-3 right-3 flex items-center gap-2 rounded-full bg-ink/90 px-3 py-2 text-xs text-bone">
                 <Image
                   src="/images/brands/lx7-mark.png"
-                  alt="LX7 logo"
+                  alt="LX7 House logo"
                   width={90}
                   height={72}
                   loading="lazy"
                   className="h-4 w-auto object-contain"
                 />
-                <span>Also for LX7</span>
+                <span>Also for LX7 House</span>
               </div>
             </div>
           )}

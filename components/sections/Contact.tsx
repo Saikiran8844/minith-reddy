@@ -82,7 +82,7 @@ export default function Contact({
     },
     profile.instagram && {
       label: "Instagram",
-      handle: "View profile",
+      handle: `@${profile.instagram.replace(/\/+$/, "").split("/").pop()}`,
       href: profile.instagram,
     },
   ].filter(Boolean) as { label: string; handle: string; href: string }[];

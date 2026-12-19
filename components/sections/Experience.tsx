@@ -101,7 +101,7 @@ export default function Experience() {
 
   return (
     <section id="experience" ref={root} className="relative z-10 overflow-hidden bg-ink text-bone" aria-label="Experience">
-      {/* Progression rail — Sales → … → Influencer Marketing */}
+      {/* Progression rail — Sales → … → Influencer Marketing Specialist */}
       <div className="sticky top-0 z-20 hidden px-gutter pt-24 lg:absolute lg:inset-x-0 lg:block">
         <ol className="flex items-center gap-3 text-xs uppercase tracking-[0.14em]">
           {progression.map((p, i) => (

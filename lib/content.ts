@@ -7,21 +7,16 @@
 export const profile = {
   name: "Minith Reddy",
   firstName: "Minith",
-  role: "Social Media & Influencer Marketing Executive",
+  role: "Social Media & Influencer Marketing Specialist",
   tagline: "Influencer Partnerships • Social Media Campaigns • Brand Growth • Sales",
   statement: "Turning creators, content and campaigns into brand growth.",
   email: "minithreddy07@gmail.com",
   phone: "+91 9010405016",
   phoneHref: "tel:+919010405016",
-  location: "South India",
+  location: "New Delhi",
   languages: ["English", "Hindi", "Telugu", "Tamil", "Kannada*"],
-  /**
-   * Social profiles are NOT listed on the resume.
-   * Paste the real URLs here and they will appear in the contact section automatically.
-   */
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/minith-reddy-tokala/",
   instagram: "",
-  /** Photos supplied by Minith (graded + cropped versions live in /public/images, originals in /resources). */
   portrait: "/images/minith-red-fort.jpg",
   heroPortrait: "/images/minith-office.jpg",
 };
@@ -42,13 +37,13 @@ export const reach = {
 export type Brand = { name: string; note: string; logo?: string; logoW?: number; logoH?: number };
 
 export const brands: Brand[] = [
-  { name: "Upchar", note: "Influencer marketing" },
+  { name: "Upchar", note: "Influencer Marketing Specialist" },
   { name: "CarrotKart", note: "Social, content & Shopify", logo: "/images/brands/carrotkart-mark.png", logoW: 505, logoH: 580 },
   { name: "LX7", note: "Social, content & marketing", logo: "/images/brands/lx7-mark.png", logoW: 90, logoH: 72 },
 ];
 
 export const summary =
-  "Marketing and sales professional with hands-on experience in influencer marketing, social media promotions, customer engagement, sales, and relationship management. Currently working with Upchar in social media influencer marketing, supporting creator-led campaigns across South India.";
+  "Marketing and sales professional with hands-on experience in Influencer Marketing Specialist, social media promotions, customer engagement, sales, and relationship management. Currently working with Upchar in social media Influencer Marketing Specialist, supporting creator-led campaigns across South India.";
 
 export const positioning = {
   statement: "I connect brands with the right creators, audiences and opportunities.",
@@ -76,9 +71,9 @@ export const primaryRoles: Role[] = [
   {
     id: "upchar",
     company: "Upchar",
-    title: "Social Media & Influencer Marketing Executive",
+    title: "Social Media & Influencer Marketing Specialist",
     period: "May 2026 — Present",
-    chapter: "Influencer Marketing",
+    chapter: "Influencer Marketing Specialist",
     points: [
       "Building a creator network across South India, helping the brand reach new and relevant audiences.",
       "Researching influencers on audience fit, content category, engagement, reach and brand relevance.",
@@ -148,7 +143,7 @@ export const progression = [
   "Customer Relationships",
   "E-commerce",
   "Social Media",
-  "Influencer Marketing",
+  "Influencer Marketing Specialist",
 ];
 
 export type Stage = {
@@ -178,7 +173,7 @@ export type Capability = {
 };
 
 export const capabilities: Capability[] = [
-  { name: "Influencer Marketing", note: "Creator sourcing, outreach, relationship building", tone: "#e8542a", glyph: "◎" },
+  { name: "Influencer Marketing Specialist", note: "Creator sourcing, outreach, relationship building", tone: "#e8542a", glyph: "◎" },
   { name: "Creator Sourcing", note: "Discovery across Instagram, Facebook and other platforms", tone: "#c7a27a", glyph: "⌕" },
   { name: "Creator Relations", note: "First contact through repeat collaborations", tone: "#8e5a6c", glyph: "∞" },
   { name: "Campaign Management", note: "Planning, coordination, timelines, deliverables", tone: "#44584a", glyph: "▦" },
@@ -212,7 +207,7 @@ export const socialThinking = [
 export const tools = ["Instagram", "Facebook", "Shopify", "Canva", "Microsoft Excel", "ChatGPT", "Gemini AI"];
 
 export const about = {
-  lead: "Marketing and sales professional with experience across influencer marketing, social media promotions, customer engagement, sales, relationship management and e-commerce.",
+  lead: "Marketing and sales professional with experience across Influencer Marketing Specialist, social media promotions, customer engagement, sales, relationship management and e-commerce.",
   range: [
     "Creator relationships",
     "Campaign execution",
@@ -233,6 +228,6 @@ export const story = {
     { year: "2022", label: "Sales", text: "Showroom sales at Emadi Silver Jewellery — guiding purchase decisions and earning customer trust." },
     { year: "2023", label: "Sales / Customer", text: "Repeat customer interactions, product communication and showroom operations." },
     { year: "2025", label: "Social + E-commerce", text: "Customer experience at LeadtoConnect, tele sales at Adriodit, and freelance social, content and Shopify for CarrotKart / LX7." },
-    { year: "2026", label: "Influencer Marketing", text: "Social Media & Influencer Marketing Executive at Upchar — creator-led campaigns across South India." },
+    { year: "2026", label: "Influencer Marketing Specialist", text: "Social Media & Influencer Marketing Specialist at Upchar — creator-led campaigns across South India." },
   ],
 };

@@ -1,6 +1,6 @@
 # Minith Reddy — Portfolio
 
-Premium, motion-led portfolio for Minith Reddy, Social Media & Influencer Marketing Executive.
+Premium, motion-led portfolio for Minith Reddy, Social Media & Influencer Marketing Specialist.
 
 **Stack:** Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · GSAP 3 (ScrollTrigger, SplitText) · Lenis smooth scroll
 

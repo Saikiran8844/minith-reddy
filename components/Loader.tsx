@@ -101,7 +101,7 @@ export default function Loader() {
     >
       <div data-meta className="eyebrow flex justify-between">
         <span>Portfolio — {new Date().getFullYear()}</span>
-        <span className="hidden sm:inline">Social Media &amp; Influencer Marketing</span>
+        <span className="hidden sm:inline">Social Media &amp; Influencer Marketing Specialist</span>
       </div>
 
       <div className="grid flex-1 place-items-center">

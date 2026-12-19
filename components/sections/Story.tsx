@@ -84,7 +84,7 @@ export default function Story() {
         </ol>
 
         <div className="mt-4 flex flex-wrap items-center gap-3 text-sm uppercase tracking-[0.14em] text-bone/50">
-          {["Sales", "Customer Relationships", "E-commerce", "Social Media", "Influencer Marketing"].map((p, i, a) => (
+          {["Sales", "Customer Relationships", "E-commerce", "Social Media", "Influencer Marketing Specialist"].map((p, i, a) => (
             <span key={p} className="flex items-center gap-3" data-reveal="rise" data-delay={i * 0.08}>
               <span className={i === a.length - 1 ? "text-flare" : ""}>{p}</span>
               {i < a.length - 1 && <span aria-hidden="true">→</span>}

@@ -86,10 +86,10 @@ export default function Workflow() {
   };
 
   return (
-    <section id="work" ref={root} className="relative z-10 bg-bone text-ink" aria-label="Influencer marketing workflow">
+    <section id="work" ref={root} className="relative z-10 bg-bone text-ink" aria-label="Influencer Marketing Specialist workflow">
       <div className="px-gutter pb-16 pt-24 sm:pt-36">
         <div className="mb-10 flex items-center gap-4">
-          <span className="eyebrow">(03) — Influencer Marketing</span>
+          <span className="eyebrow">(03) — Influencer Marketing Specialist</span>
           <span data-reveal="rule" className="rule flex-1" />
         </div>
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">

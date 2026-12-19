@@ -22,11 +22,11 @@ const instrument = localFont({
 });
 
 export const metadata: Metadata = {
-  title: `${profile.name} — Social Media & Influencer Marketing`,
+  title: `${profile.name} — Social Media & Influencer Marketing Specialist`,
   description:
-    "Minith Reddy — Social Media & Influencer Marketing Executive. Creator sourcing, creator relations, campaign management, social media, Shopify e-commerce and sales.",
+    "Minith Reddy — Social Media & Influencer Marketing Specialist. Creator sourcing, creator relations, campaign management, social media, Shopify e-commerce and sales.",
   openGraph: {
-    title: `${profile.name} — Social Media & Influencer Marketing`,
+    title: `${profile.name} — Social Media & Influencer Marketing Specialist`,
     description: profile.statement,
     type: "website",
   },

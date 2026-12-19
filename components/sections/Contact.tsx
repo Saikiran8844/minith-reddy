@@ -83,7 +83,7 @@ export default function Contact() {
         <div className="flex items-center gap-4">
           <span className="eyebrow">(09) — Contact</span>
           <span className="h-px flex-1 bg-ink/20" />
-          <span className="eyebrow hidden sm:inline">Open to influencer marketing, social &amp; brand partnership roles</span>
+          <span className="eyebrow hidden sm:inline">Open to Influencer Marketing Specialist, social &amp; brand partnership roles</span>
         </div>
 
         <h2 data-contact-lines className="my-12" aria-label="Let's create something that moves.">
